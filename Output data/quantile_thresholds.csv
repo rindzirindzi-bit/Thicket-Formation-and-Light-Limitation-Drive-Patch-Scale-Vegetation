@@ -1,0 +1,7 @@
+Variable,Quantile,Threshold_at_25GroundC
+Tree cover,0.25,19.42
+Tree cover,0.75,51.32
+Transmittance,0.25,86.56
+Transmittance,0.75,62.76
+LAI,0.25,0.14
+LAI,0.75,0.88

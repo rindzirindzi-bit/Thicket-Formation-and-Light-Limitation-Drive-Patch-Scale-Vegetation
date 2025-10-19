@@ -1,0 +1,15 @@
+,s.A,s.B,s.C,s.D,s.E,index,stat,p.value
+Brachylaena.discolor,0,0,0,0,1,5,0.816496581,0.003996004
+Canthium.ciliatum,0,0,0,0,1,5,0.948090926,0.000999001
+Canthium.mundianum,0,0,0,0,1,5,1,0.000999001
+Carissa.macrocarpa,0,0,0,0,1,5,0.798007469,0.002997003
+Dovyalis.rotundifolia,0,0,0,0,1,5,0.816496581,0.002997003
+Ehretia.rigida,0,0,0,0,1,5,0.67991124,0.031968032
+Maytenus.buxifolia,0,0,0,0,1,5,0.53293871,0.054945055
+Olea.europaea,0,0,0,1,1,15,0.687456567,0.050949051
+Putterlickia.pyracantha,0,0,0,0,1,5,0.552052447,0.048951049
+Scolopia.mundii,0,0,0,0,1,5,0.627645914,0.016983017
+Scutia.myrtina,0,0,1,1,1,25,0.949909054,0.000999001
+Vachellia.karroo,0,1,1,1,0,22,0.995278353,0.000999001
+Ziziphus.mucronata,0,0,0,0,1,5,0.571428571,0.03996004
+Dummy,1,0,0,0,0,1,1,0.000999001
